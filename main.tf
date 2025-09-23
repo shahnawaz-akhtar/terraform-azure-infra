@@ -19,4 +19,7 @@ resource "azurerm_resource_group" "rg" {
 #   resource_group_name  = each.value.name
 #   virtual_network_name = each.value
 #   address_prefixes     = each.value.address_prefixes
-# }
+# }resource "azurerm_resource_group" "rg-03-sept" {
+  name     = "rg-03-sept"
+  location = "West Europe"
+}
